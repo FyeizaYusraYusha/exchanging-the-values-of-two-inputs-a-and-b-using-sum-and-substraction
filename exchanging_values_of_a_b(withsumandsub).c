@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    int a,b;
+    printf("Enter two numbers:");
+    scanf("%d %d",&a,&b);
+    printf("a:%d, b:%d\n",a,b);
+    b=a-b;
+    a=a-b;
+    b=a+b;
+    printf("a:%d, b:%d\n",a,b);
+    return 0;
+}
